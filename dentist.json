@@ -1,0 +1,4241 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-05-02T13:41:46Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 1705001573,
+      "lat": 13.902443,
+      "lon": 100.5382509,
+      "tags": {
+        "addr:housenumber": "58/43",
+        "amenity": "dentist",
+        "name": "คลินิคทันตแพทย์สมเกียรติ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1705001578,
+      "lat": 13.9018075,
+      "lon": 100.5382477,
+      "tags": {
+        "addr:housenumber": "58/21",
+        "amenity": "dentist",
+        "name": "คลีนิคทันตแพทย์ 89"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1705001583,
+      "lat": 13.9048895,
+      "lon": 100.5381826,
+      "tags": {
+        "addr:housenumber": "58/79",
+        "amenity": "dentist",
+        "name": "คลีนิคบ้านรักฟัน"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1706519313,
+      "lat": 13.9080257,
+      "lon": 100.5380679,
+      "tags": {
+        "amenity": "dentist",
+        "name": "ใจเพชรทันตแพทย์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1851304782,
+      "lat": 13.8012453,
+      "lon": 100.3180212,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Mu Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2169207109,
+      "lat": 13.7626448,
+      "lon": 100.4995578,
+      "tags": {
+        "amenity": "dentist",
+        "name": "The Bliss dental clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2196827640,
+      "lat": 13.7467718,
+      "lon": 100.5449523,
+      "tags": {
+        "amenity": "dentist",
+        "contact:phone": "022557772",
+        "healthcare": "dentist",
+        "name": "i-dent"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2309195936,
+      "lat": 13.6913809,
+      "lon": 100.6705952,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คลินิดทันตกรรม วี สไมล์ พลัส",
+        "name:en": "We Smile+ Dental Clinic",
+        "opening_hours": "Mo-Su 10:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2322096243,
+      "lat": 13.7617298,
+      "lon": 100.4976302,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dental Time"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2430406396,
+      "lat": 13.7613044,
+      "lon": 100.4971839,
+      "tags": {
+        "addr:housenumber": "139",
+        "addr:postcode": "10200",
+        "addr:street": "ถนนจักรพงษ์",
+        "amenity": "dentist",
+        "email": "AllAboutToothDental@gmail.com",
+        "healthcare": "dentist",
+        "internet_access": "wlan",
+        "name": "อะเบาท์ทูธเดนทัลคลินิก",
+        "name:en": "About tooth dental cilnic",
+        "opening_hours": "Mo-Sa 10:00-20:30",
+        "phone": "+66993431325"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3106309193,
+      "lat": 13.6694981,
+      "lon": 100.4280499,
+      "tags": {
+        "amenity": "dentist",
+        "name": "บ้านฟอฟันคลินิกทันตกรรม"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3279937424,
+      "lat": 13.6501329,
+      "lon": 100.3869438,
+      "tags": {
+        "amenity": "dentist",
+        "name": "คลินิกทันตกรรทแอทสไมล์",
+        "name:en": "@ Smile Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3340954455,
+      "lat": 13.7054756,
+      "lon": 100.5345408,
+      "tags": {
+        "amenity": "dentist",
+        "name": "คลีนิค สมชัยฑันตแพทย์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3349329599,
+      "lat": 13.7054979,
+      "lon": 100.5328742,
+      "tags": {
+        "amenity": "dentist",
+        "name": "กัลยาณีฑันตแพทย์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3474870794,
+      "lat": 13.7426536,
+      "lon": 100.572218,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Pacific Dental Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3478544544,
+      "lat": 13.7094395,
+      "lon": 100.3951729,
+      "tags": {
+        "addr:city": "บางแค",
+        "addr:housenumber": "1425",
+        "addr:postcode": "10160",
+        "addr:street": "ถนนเพชรเกษม",
+        "amenity": "dentist",
+        "name": "ศูนย์ทันตกรรมสาย 2",
+        "opening_hours": "09:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3480409727,
+      "lat": 13.7093884,
+      "lon": 100.3945507,
+      "tags": {
+        "amenity": "dentist",
+        "name": "เจริญนครทันตแพทย์ 3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3707008821,
+      "lat": 13.7793857,
+      "lon": 100.5733082,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Veranda"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3724581576,
+      "lat": 13.7875487,
+      "lon": 100.567436,
+      "tags": {
+        "amenity": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3733367229,
+      "lat": 13.7862442,
+      "lon": 100.5776711,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Dental Vision"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3778156486,
+      "lat": 13.7399913,
+      "lon": 100.5639457,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Poonparnu Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4205169391,
+      "lat": 13.777635,
+      "lon": 100.5788237,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Deezy dental home",
+        "opening_hours": "Mo-Fr 10:00-20:00; Sa 09:00-17:00; PH closed",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4340705795,
+      "lat": 13.7765751,
+      "lon": 100.573032,
+      "tags": {
+        "addr:housenumber": "167/16",
+        "addr:street": "Ratchadapisek",
+        "amenity": "dentist",
+        "name": "The Ivory Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4353998492,
+      "lat": 13.7487283,
+      "lon": 100.5484199,
+      "tags": {
+        "amenity": "dentist",
+        "name": "RSU Vanit 2 building"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4394439789,
+      "lat": 13.7927816,
+      "lon": 100.6526076,
+      "tags": {
+        "addr:housenumber": "19/247-248",
+        "addr:postcode": "10240",
+        "addr:street": "ถนนนวมินทร์",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "ทันตรักษ์ คลินิค",
+        "name:th": "ทันตรักษ์ คลินิค",
+        "opening_hours": "Mo-Sa 09:00-20:00; Su 09:00-17:00",
+        "phone": "027346346"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4405710289,
+      "lat": 13.7449653,
+      "lon": 100.5851574,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "โรงพยาบาลกรุงเทพ",
+        "name:en": "Bangkok Hospital",
+        "name:th": "โรงพยาบาลกรุงเทพ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4409243994,
+      "lat": 13.7195425,
+      "lon": 100.5612172,
+      "tags": {
+        "amenity": "dentist",
+        "name:en": "Smile Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4460800304,
+      "lat": 13.7416984,
+      "lon": 100.562171,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Asok Montri Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4466101304,
+      "lat": 13.7023409,
+      "lon": 100.602832,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dental Clinic",
+        "source": "GPS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4475356238,
+      "lat": 13.7261412,
+      "lon": 100.5801758,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Denta-Joy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4475385064,
+      "lat": 13.7283547,
+      "lon": 100.5810684,
+      "tags": {
+        "addr:city": "แขวงคลองตันเหนือ",
+        "addr:housenumber": "148",
+        "addr:postcode": "10110",
+        "addr:street": "ซอยทองหล่อ 4",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist;orthodontics;dental_oral_maxillo_facial_surgery",
+        "name": "Asavanant Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4475556537,
+      "lat": 13.7295806,
+      "lon": 100.5699174,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Keishikai"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4500234458,
+      "lat": 13.7062641,
+      "lon": 100.3571914,
+      "tags": {
+        "amenity": "dentist",
+        "name": "คลินิกทันตกรรมเอเชีย"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4511505190,
+      "lat": 13.7302127,
+      "lon": 100.5154339,
+      "tags": {
+        "amenity": "dentist",
+        "email": "usmile@drsmilebkk.com",
+        "name:en": "Dr. Smile dental clinic",
+        "phone": "+66020733878",
+        "website": "http://www.drsmilebkk.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4517950497,
+      "lat": 13.7597599,
+      "lon": 100.5701684,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4522815712,
+      "lat": 13.7057521,
+      "lon": 100.3503711,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "ทันตกรรมโปรเด็นท์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4525724412,
+      "lat": 13.6927554,
+      "lon": 100.3797731,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4525852840,
+      "lat": 13.6870911,
+      "lon": 100.3626789,
+      "tags": {
+        "amenity": "dentist",
+        "name": "คลินิกทันตกรรมพีสไมล์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4529562422,
+      "lat": 13.6910264,
+      "lon": 100.3423245,
+      "tags": {
+        "amenity": "dentist",
+        "name": "ชาติชานทันตแพทย์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4529562423,
+      "lat": 13.6911971,
+      "lon": 100.3422883,
+      "tags": {
+        "amenity": "dentist",
+        "name": "วิภาพร คลินิกทันตกรรม"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4531164363,
+      "lat": 13.7048905,
+      "lon": 100.3397092,
+      "tags": {
+        "amenity": "dentist",
+        "name": "ศูนย์ทันตกรรมธนบุรี"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4549199089,
+      "lat": 13.7324606,
+      "lon": 100.5648446,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name:en": "Dental White"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4553851294,
+      "lat": 13.7230399,
+      "lon": 100.5663749,
+      "tags": {
+        "amenity": "dentist",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4613995092,
+      "lat": 13.9284655,
+      "lon": 100.5319415,
+      "tags": {
+        "amenity": "dentist",
+        "name:en": "Dentalcare Center"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4620842294,
+      "lat": 13.8286621,
+      "lon": 100.5682708,
+      "tags": {
+        "amenity": "dentist",
+        "name:en": "Smile Diary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4625274091,
+      "lat": 13.9336561,
+      "lon": 100.5352776,
+      "tags": {
+        "amenity": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4633782619,
+      "lat": 13.9190303,
+      "lon": 100.6846023,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Sai Mai Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4640099695,
+      "lat": 13.7418405,
+      "lon": 100.5542488,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name:en": "Belinda"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4641942698,
+      "lat": 13.9596443,
+      "lon": 100.6214466,
+      "tags": {
+        "amenity": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4661808130,
+      "lat": 13.8585198,
+      "lon": 100.6264256,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Ldc"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4665569193,
+      "lat": 13.7207874,
+      "lon": 100.5160243,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4665597490,
+      "lat": 13.720436,
+      "lon": 100.5160644,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name:en": "Denta Smile"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4672020892,
+      "lat": 13.7381059,
+      "lon": 100.5617936,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4744953558,
+      "lat": 13.745583,
+      "lon": 100.5319262,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Dental clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4744962826,
+      "lat": 13.7431383,
+      "lon": 100.5463409,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Bangkok Smile",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4744965994,
+      "lat": 13.742972,
+      "lon": 100.553188,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Grand Dental"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4744966533,
+      "lat": 13.7439661,
+      "lon": 100.5546103,
+      "tags": {
+        "addr:street": "Sukhumvit Soi 5",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Bangkok Smile"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4787894424,
+      "lat": 13.7980296,
+      "lon": 100.5956831,
+      "tags": {
+        "addr:street": "โชคชัย 4",
+        "amenity": "dentist",
+        "name:en": "TunTaLux"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4816040621,
+      "lat": 13.7152988,
+      "lon": 100.5710968,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "วิชัยทันตแพทย์",
+        "name:th": "วิชัยทันตแพทย์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4989158723,
+      "lat": 13.7352253,
+      "lon": 100.5608478,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "นีโอสไมล์",
+        "name:en": "neosmile dental clinic",
+        "opening_hours": "Mo-Su 09:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5075553922,
+      "lat": 13.7453097,
+      "lon": 100.5444307,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Truth Dental Clinic",
+        "name:en": "Truth Dental Clinic",
+        "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5147162421,
+      "lat": 13.7797987,
+      "lon": 100.5366393,
+      "tags": {
+        "addr:housenumber": "88",
+        "addr:postcode": "10400",
+        "addr:street": "อารีย์สัมพันธ์ 7",
+        "amenity": "dentist",
+        "internet_access": "wlan",
+        "name": "เดนต้าสมายล์คลินิก ซ.อารีย์สัมพันธ์ 7",
+        "name:en": "Dentasmile Dental Clinic : Areesamphan",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "phone": "026740708",
+        "website": "http://www.dentasmileclinic.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5255005912,
+      "lat": 13.8424531,
+      "lon": 100.4914974,
+      "tags": {
+        "amenity": "dentist",
+        "disused:amenity": "bank",
+        "disused:atm": "yes",
+        "disused:name": "SCB",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5263801659,
+      "lat": 13.7700841,
+      "lon": 100.5042521,
+      "tags": {
+        "addr:housenumber": "354/5",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "ศิริพงษ์ทันตแพทย์",
+        "name:th": "ศิริพงษ์ทันตแพทย์",
+        "short_name:th": "ศิริพงษ์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5325330021,
+      "lat": 13.7284034,
+      "lon": 100.5351074,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name:en": "Like Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5450950647,
+      "lat": 13.7194832,
+      "lon": 100.584678,
+      "tags": {
+        "addr:apartment": "2/70",
+        "addr:housename": "Bangkok Mediplex Building",
+        "addr:street": "Sukhumvit Soi 42",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "level": "0",
+        "name": "dds clinic",
+        "opening_hours": "Mo-We, Fr-Su 09:30-18:30",
+        "phone": "+66 2 7136478-80",
+        "website": "https://www.ddsbangkok.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5466084240,
+      "lat": 13.7145797,
+      "lon": 100.5917988,
+      "tags": {
+        "amenity": "dentist",
+        "check_date:opening_hours": "2024-08-19",
+        "healthcare": "dentist",
+        "name": "Set Smile",
+        "opening_hours": "Mo-Su 10:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5491110421,
+      "lat": 13.742675,
+      "lon": 100.5134868,
+      "tags": {
+        "amenity": "dentist",
+        "name": "หมอฟัน",
+        "opening_hours": "Mo-Su 09:00-18:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5522025939,
+      "lat": 13.6779679,
+      "lon": 100.7233773,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Suvarnabhumi Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5614482981,
+      "lat": 13.726011,
+      "lon": 100.5802263,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "DentaJoy",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "phone": "+66 2 7893033"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5727612621,
+      "lat": 13.7680279,
+      "lon": 100.6230167,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Dr. Mos Dental Clinic",
+        "opening_hours": "Tu-Su 11:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6009172192,
+      "lat": 13.9216137,
+      "lon": 100.6832224,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dental Clinic Pasook"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6012563598,
+      "lat": 13.8887401,
+      "lon": 100.6551828,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6027467865,
+      "lat": 13.927143,
+      "lon": 100.5991908,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6033903198,
+      "lat": 13.9202062,
+      "lon": 100.6847175,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6132443386,
+      "lat": 13.7260594,
+      "lon": 100.6086231,
+      "tags": {
+        "amenity": "dentist",
+        "internet_access": "wlan",
+        "name": "Dr Sunil Phol"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6144636857,
+      "lat": 13.7280491,
+      "lon": 100.5360109,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Bangkok Smile",
+        "phone": "+66 (2) 2105 4288"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6144637870,
+      "lat": 13.7278954,
+      "lon": 100.5360438,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรม เอ็ม ดี เค แอท สีลม",
+        "name:en": "Mahanakhon Dental Kingdom",
+        "name:th": "คลินิกทันตกรรม เอ็ม ดี เค แอท สีลม"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6149000376,
+      "lat": 13.7431111,
+      "lon": 100.5532521,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Grand Dental Clinic",
+        "opening_hours": "Mo-Su 12:00-00:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6158149693,
+      "lat": 13.8332446,
+      "lon": 100.4682893,
+      "tags": {
+        "addr:housenumber": "84/214",
+        "addr:postcode": "11000",
+        "addr:street": "ถนนบางศรีเมือง",
+        "addr:subdistrict": "บางศรีเมือง",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "เด็นท์ แอนด์ เมด คลินิก",
+        "name:en": "Dent & Med Clinic",
+        "name:th": "เด็นท์ แอนด์ เมด คลินิก",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "phone": "0 2882 8992-3",
+        "website": "https://www.facebook.com/DentMedClinic/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6162919468,
+      "lat": 13.8313103,
+      "lon": 100.469461,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "ฮีโร่ เดนทัล แคร์ คลินิกทันตกรรม",
+        "name:en": "Hero Dental Care Clinic",
+        "name:th": "ฮีโร่ เดนทัล แคร์ คลินิกทันตกรรม",
+        "note": "Schedule an appointment before visiting.\nFB page: ฮีโร่ เดนทัล แคร์ คลินิกทันตกรรม",
+        "opening_hours": "Mo-Su 09:00-20:20",
+        "phone": "0 2447 3656, 09 5564 9558"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6270591387,
+      "lat": 13.770856,
+      "lon": 100.4836081,
+      "tags": {
+        "amenity": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6270591388,
+      "lat": 13.7713553,
+      "lon": 100.4832849,
+      "tags": {
+        "amenity": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6270592091,
+      "lat": 13.7755346,
+      "lon": 100.4794715,
+      "tags": {
+        "amenity": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6274385909,
+      "lat": 13.7762922,
+      "lon": 100.4797979,
+      "tags": {
+        "amenity": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6287460594,
+      "lat": 13.721164,
+      "lon": 100.5166852,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6315288895,
+      "lat": 13.7952512,
+      "lon": 100.3276285,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6339282773,
+      "lat": 13.7640095,
+      "lon": 100.5406233,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist",
+        "name": "PS Smile"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6339282781,
+      "lat": 13.763947,
+      "lon": 100.5408553,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist",
+        "name": "Smileland"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6372463560,
+      "lat": 13.6971572,
+      "lon": 100.5105835,
+      "tags": {
+        "amenity": "dentist",
+        "email": "dentisthouse@gmail.com",
+        "healthcare": "dentist",
+        "healthcare:speciality": "general",
+        "name": "บ้านทันตแพทย์คลินิก",
+        "name:en": "Ban Thantaphaet Clinic",
+        "name:th": "บ้านทันตแพทย์คลินิก",
+        "phone": "022914266",
+        "website": "http://dentisthouse.igetweb.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6390064165,
+      "lat": 13.843388,
+      "lon": 100.4968695,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Smile Club Dental Clinic",
+        "name:en": "Smile Club Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6391901503,
+      "lat": 13.7902417,
+      "lon": 100.5456066,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6561404917,
+      "lat": 13.7315183,
+      "lon": 100.5689127,
+      "tags": {
+        "addr:country": "TH",
+        "addr:housenumber": "4A-10 4th floor, Building A (helix)",
+        "addr:postcode": "10110",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "693 ถนนสุขุมวิท",
+        "amenity": "dentist",
+        "description": "Dental Signature at Emquartier is located on the 4th floor within Emquartier shopping mall building A (Helix building) infront of glass lifts. The thailand dental clinic is 1 floor below Helix Garden",
+        "email": "eq@bangkokdentalcenter.com",
+        "healthcare": "dentist",
+        "healthcare:speciality": "cosmetic_dentistry;implantology;dentistry;dental;dental_oral_maxillo_facial_surgery;denturist;dental_surgery",
+        "level": "4",
+        "name": "Dental Signature Emquartier",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "operator": "Dental Corporation PLC",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "phone": "+6620036322",
+        "website": "https://www.dentalsignature.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6561429397,
+      "lat": 13.8030361,
+      "lon": 100.613935,
+      "tags": {
+        "addr:city": "กรุงเทพมหานคร",
+        "addr:country": "TH",
+        "addr:housenumber": "Room 328, 3nd Floor",
+        "addr:postcode": "10230",
+        "addr:street": "ถนนประดิษฐ์มนูธรรม",
+        "amenity": "dentist",
+        "description": "Dental Signature at Central Festival Eastville is located on the 3rd floor within the main wing the shopping mall next to major cineplex",
+        "email": "eastville@bangkokdentalcenter.com",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist;dentistry;family_dentistry;cosmetic_dentistry;implantology;orthodontics;dental",
+        "level": "3",
+        "name": "Dental Signature Central Eastville",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "operator": "Dental Corporation PLC",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "phone": "+6621154583",
+        "website": "https://dentalsignature.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6561468875,
+      "lat": 13.6955707,
+      "lon": 100.6481834,
+      "tags": {
+        "addr:country": "TH",
+        "addr:housenumber": "Room No.3034, 3rd Floor",
+        "addr:place": "Srinagarindra",
+        "addr:postcode": "10250",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนศรีนครินทร์",
+        "amenity": "dentist",
+        "branch": "Seacon Square",
+        "check_date:opening_hours": "2022-04-02",
+        "description": "Smile Signature Seacon Square is part of Thailand's largest dental clinic network group. Smile Signature dental clinic Seacon Square is located on the 3rd floor of seacon square shopping mall at Tesco Lotus side, one floor below food court.",
+        "email": "contact@smilesignature.com",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist;dentistry;cosmetic_dentistry;implantology;orthodontics;family_dentistry;dental_oral_maxillo_facial_surgery;dental_surgery;dental",
+        "name": "Smile Signature",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "operator": "Dental Corporation PLC",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "phone": "+6627219100",
+        "website": "https://www.smilesignature.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6561475917,
+      "lat": 13.7984401,
+      "lon": 100.5742129,
+      "tags": {
+        "addr:country": "TH",
+        "addr:housenumber": "257/26",
+        "addr:place": "ratchadapisek",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนรัชดาภิเษก",
+        "addr:suburb": "lad phrao",
+        "amenity": "dentist",
+        "email": "contact@smilesignature.com",
+        "healthcare": "dentist",
+        "healthcare:speciality": "cosmetic_dentistry;implantology;orthodontics;dental_oral_maxillo_facial_surgery;dentist",
+        "level": "4",
+        "name": "Smile Signature Ratchada Dental Clinic",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "operator": "Dental Corporation PLC",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "phone": "+662696933",
+        "website": "https://www.smilesignature.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6561494760,
+      "lat": 13.8228298,
+      "lon": 100.5654584,
+      "tags": {
+        "addr:country": "TH",
+        "addr:housenumber": "1701/12",
+        "addr:place": "Chatuchak",
+        "addr:postcode": "10900",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "amenity": "dentist",
+        "description": "Smile Signature Phahoyothin is part of Smile Signature dental clinics - one of Thailand's largest dental clinic network group. Located infront of Supalai condomiums nearby Jatujak along main Phahon Yothin Road",
+        "email": "contact@smilesignature.com",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist;dentistry;dental;dental_oral_maxillo_facial_surgery;dental_surgery;cosmetic_dentistry;implantology;orthodontics",
+        "level": "3",
+        "name": "Smile Signature Phahoyothin",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "operator": "Dental Corporation PLC",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "phone": "+6629301812",
+        "website": "https://www.smilesignature.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6561537013,
+      "lat": 13.7770695,
+      "lon": 100.4761874,
+      "tags": {
+        "addr:country": "TH",
+        "addr:housenumber": "Room 304/3, 3rd Floor",
+        "addr:place": "bangkok-noi",
+        "addr:postcode": "10700",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนบรมราชชนนี",
+        "amenity": "dentist",
+        "description": "Smile Signature Pinklao is part of Smile Signature dental clinics - one of Thailand's largest dental clinic network group. The thailand dental clinic is located inside Central Plaza Pinklao shopping mall on 3rd floor (men's section)",
+        "email": "contact@smilesignature.com",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist;dentistry;cosmetic_surgery;implantology;orthodontics;dental;dental_surgery;oral_surgery",
+        "name": "Smile Signature Pinklao",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "operator": "Dental Corporation PLC",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "phone": "+6628826011",
+        "website": "https://www.smilesignature.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6778579485,
+      "lat": 13.7507074,
+      "lon": 100.5386503,
+      "tags": {
+        "addr:housenumber": "745/43-44",
+        "addr:street": "ถนนเพชรบุรี",
+        "amenity": "dentist",
+        "name:en": "Thantakit Dental Clinic",
+        "website": "https://www.thantakit.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6796880897,
+      "lat": 13.8385459,
+      "lon": 100.515988,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7085692215,
+      "lat": 13.8480777,
+      "lon": 100.5670922,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรมแอทเคยู"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086049242,
+      "lat": 13.8207759,
+      "lon": 100.5794277,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรมฟัน แฟ็กทอรี่"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086049244,
+      "lat": 13.821307,
+      "lon": 100.5794796,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "ลิลิตคลินิกทันตกรรม"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086049249,
+      "lat": 13.8201275,
+      "lon": 100.5794545,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรมสไมล์เพลส"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086049251,
+      "lat": 13.8220836,
+      "lon": 100.579447,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "เซย์ชิคเดนทัล จันทรเกษม"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8293950981,
+      "lat": 13.6569312,
+      "lon": 100.624069,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Absolute Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8944098485,
+      "lat": 13.7778881,
+      "lon": 100.6470701,
+      "tags": {
+        "addr:postcode": "10240",
+        "addr:street": "ถนนอาคารสงเคราะห์",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "orthodontics",
+        "name": "ศูนย์ทันตกรรมแฟมิลี่ คลองจั่น",
+        "opening_hours": "Mo-Su 10:00-17:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9026269084,
+      "lat": 13.8424441,
+      "lon": 100.4914504,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "The Orange Dental Clinic",
+        "name:en": "The Orange Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9063664438,
+      "lat": 13.7503812,
+      "lon": 100.5126631,
+      "tags": {
+        "addr:city": "แขวงวัดเทพศิรินทร์",
+        "addr:housenumber": "518-520",
+        "addr:postcode": "10100",
+        "addr:street": "ถนนบำรุงเมือง",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "general;orthodontics",
+        "name": "SML Dental Clinic",
+        "opening_hours": "Mo-Su 11:00-19:00",
+        "phone": "02-224-9663 , 086-601-2302"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9196815306,
+      "lat": 13.7689991,
+      "lon": 100.6057911,
+      "tags": {
+        "addr:city": "แขวงพลับพลา เขตวังทองหลาง",
+        "addr:housenumber": "456/11-12",
+        "addr:postcode": "10310",
+        "addr:street": "ถนนศรีวรา",
+        "amenity": "dentist",
+        "email": "ydcdentalclinic@gmail.com",
+        "healthcare": "dentist",
+        "healthcare:speciality": "orthodontics;implantology;dentistry;surgery;esthetics;dental_implant;รากฟันเทียม;จัดฟันใส;วีเนียร์;ฟันปลอม;ผ่าฟันคุด;อุดฟันสวยงาม",
+        "name": "YDC Dental Clinic คลินิกทันตกรรมวายดีซี",
+        "opening_hours": "Mo-Sa 10:00-19:00",
+        "opening_hours:signed": "Su- 10:00-17:00",
+        "operator": "YDC Dental Clinic",
+        "phone": "+66025387528",
+        "website": "https://www.ydcdental.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9531680390,
+      "lat": 13.8305785,
+      "lon": 100.6081139,
+      "tags": {
+        "addr:street": "Smile Map Dental Clinic",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Smile Map Dental Clinic",
+        "opening_hours": "Th-Tu 10:30-20:00",
+        "phone": "0649397449"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9587875820,
+      "lat": 13.8283475,
+      "lon": 100.5691614,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Molar Molar Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9924431967,
+      "lat": 13.7275949,
+      "lon": 100.5806956,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dentalwise"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9938373920,
+      "lat": 13.7127905,
+      "lon": 100.6010444,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "level": "3",
+        "name": "Habito Dental Clinic",
+        "opening_hours": "Mo-Fr 11:00-20:00; Sa-Su 10:00-20:00",
+        "phone": "0955283666"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10130208537,
+      "lat": 13.926099,
+      "lon": 100.7112354,
+      "tags": {
+        "addr:city": "บึงคำพร้อย",
+        "addr:housenumber": "39/4",
+        "addr:postcode": "12150",
+        "addr:street": "หทัยราษฎร์",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "VVP Dental Clinic - คลินิกทันตกรรมวีวีพี",
+        "opening_hours": "10:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10547884080,
+      "lat": 13.6744599,
+      "lon": 100.5451177,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "level": "2",
+        "name": "Harmony Smile"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10565459984,
+      "lat": 13.626809,
+      "lon": 100.6279712,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "เทพรินททันตแพทย์"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10693793805,
+      "lat": 13.7341387,
+      "lon": 100.5261346,
+      "tags": {
+        "addr:postcode": "10330",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คริสตัล",
+        "name:en": "Crystal",
+        "name:th": "คริสตัล",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "096-991-9467"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11080944593,
+      "lat": 13.7255973,
+      "lon": 100.5093885,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "บางมดทันตกรรม",
+        "name:en": "Bang Mod Dental",
+        "name:th": "บางมดทันตกรรม"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11228718253,
+      "lat": 13.7293194,
+      "lon": 100.5359075,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "TäNN"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11240273337,
+      "lat": 13.8416089,
+      "lon": 100.5716239,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11271475031,
+      "lat": 13.7443843,
+      "lon": 100.5328047,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "orthodontics",
+        "name": "invisalign"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11272492566,
+      "lat": 13.8443599,
+      "lon": 100.6523827,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "ทันตกรรม กม.7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11272504418,
+      "lat": 13.8443902,
+      "lon": 100.6530176,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "สุนทรทันตคลินิค"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11275228423,
+      "lat": 13.6979364,
+      "lon": 100.5372485,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Hident"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11307357739,
+      "lat": 13.8588784,
+      "lon": 100.6444845,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คลินิคทันตกรรมเมล่อน"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11307357755,
+      "lat": 13.8588453,
+      "lon": 100.6438929,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "VDC Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11323335154,
+      "lat": 13.734503,
+      "lon": 100.5282684,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "I'm Dental Studio Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12164734736,
+      "lat": 13.6653913,
+      "lon": 100.4422014,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรม สไมล์พลัส",
+        "name:en": "Smile Plus Dental Clinic",
+        "opening_hours": "Mo-Su 10:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12198313123,
+      "lat": 13.6663285,
+      "lon": 100.4421395,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "My Dental Home"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12301045251,
+      "lat": 13.8610591,
+      "lon": 100.5052815,
+      "tags": {
+        "addr:district": "Mueang Nonthaburi",
+        "addr:postcode": "11000",
+        "addr:province": "Nonthaburi",
+        "addr:subdistrict": "Bang Kraso",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist",
+        "name": "Global Dental Complex"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12343396014,
+      "lat": 13.6518331,
+      "lon": 100.4972704,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "orthodontics",
+        "name": "คลินิกทันตกรรม จัดฟัน ครบวงจร บางมด"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12357746756,
+      "lat": 13.6536581,
+      "lon": 100.4975827,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "บางมดทันตกรรม"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12385717447,
+      "lat": 13.6772652,
+      "lon": 100.3845587,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Bright Smile Dental Clinic",
+        "opening_hours": "Mo-Su,PH 10:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12428810717,
+      "lat": 13.7442734,
+      "lon": 100.4808919,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dent-Mate co ltd"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12428813617,
+      "lat": 13.7389672,
+      "lon": 100.4846542,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Thonglor dental clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12428813807,
+      "lat": 13.7554847,
+      "lon": 100.4776421,
+      "tags": {
+        "amenity": "dentist",
+        "contact:line": "suresmile",
+        "name": "Suresmile dental clinic",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "0635154244"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12428813845,
+      "lat": 13.815088,
+      "lon": 100.5612954,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Trust dental clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12428815301,
+      "lat": 13.7536504,
+      "lon": 100.4780252,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Issara",
+        "opening_hours": "Mo-Fr 10:00-19:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12432328704,
+      "lat": 13.7216393,
+      "lon": 100.4592901,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12438209302,
+      "lat": 13.7424967,
+      "lon": 100.5621798,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Asok skytrain dental clinc"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12441247604,
+      "lat": 13.7882574,
+      "lon": 100.5024174,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "MOS Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12483792901,
+      "lat": 13.7045769,
+      "lon": 100.5981314,
+      "tags": {
+        "amenity": "dentist",
+        "name": "MITI Dental"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12503589601,
+      "lat": 13.7052796,
+      "lon": 100.6001148,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Lotus Onnut Dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12580915188,
+      "lat": 13.716455,
+      "lon": 100.6533141,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist",
+        "name": "iTooth Dental Clinuc",
+        "opening_hours": "Mo-Su 10:00-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12586875601,
+      "lat": 13.726302,
+      "lon": 100.5798713,
+      "tags": {
+        "amenity": "dentist",
+        "name:en": "Thong Lor Dental Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12630031617,
+      "lat": 13.7782472,
+      "lon": 100.5581887,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Loft Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12630031618,
+      "lat": 13.7782866,
+      "lon": 100.5581174,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Al Dente Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12687216016,
+      "lat": 13.7665551,
+      "lon": 100.5651267,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "A Smile"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12687804379,
+      "lat": 13.6025992,
+      "lon": 100.659812,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "มังกรคลินิกทันตกรรม"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12687811143,
+      "lat": 13.6436165,
+      "lon": 100.6491798,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรมแฮฟฟัน"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12886020278,
+      "lat": 13.650711,
+      "lon": 100.4436418,
+      "tags": {
+        "addr:district": "เขตบางขุนเทียน",
+        "addr:housenumber": "116/34",
+        "addr:postcode": "10150",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนท่าข้าม",
+        "addr:subdistrict": "แขวงแสมดำ",
+        "amenity": "dentist",
+        "check_date": "2025-09-01",
+        "check_date:currency:XBT": "2025-09-01",
+        "currency:XBT": "yes",
+        "healthcare": "dentist",
+        "name": "คลินิคทันตกรรมท่าข้าม",
+        "name:en": "Tha Kham Dental Clinic",
+        "name:th": "คลินิคทันตกรรมท่าข้าม",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "payment:lightning": "yes",
+        "payment:lightning_contactless": "no",
+        "payment:onchain": "no",
+        "phone": "+66 81 279 5001"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13148601601,
+      "lat": 13.7638164,
+      "lon": 100.4993442,
+      "tags": {
+        "addr:housenumber": "72",
+        "addr:street": "Sam Sen Road",
+        "amenity": "dentist",
+        "name": "Dental 66"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13208632284,
+      "lat": 13.9491748,
+      "lon": 100.5468021,
+      "tags": {
+        "addr:district": "ปากเกร็ด",
+        "addr:housenumber": "ึ76/8",
+        "addr:postcode": "11120",
+        "addr:province": "นนทบุรี",
+        "addr:street": "ถนนติวานนท์",
+        "addr:subdistrict": "บ้านใหม่",
+        "amenity": "dentist",
+        "check_date": "2025-10-14",
+        "check_date:currency:XBT": "2026-01-09",
+        "contact:facebook": "https://www.facebook.com/profile.php?id=100072284204787",
+        "currency:XBT": "yes",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentist",
+        "name": "A Smile Dental Clinic",
+        "opening_hours": "Mo-Su 10:00-19:00",
+        "payment:lightning": "yes",
+        "payment:lightning_contactless": "no",
+        "payment:onchain": "yes",
+        "phone": "+66 90 265 0562"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13327541481,
+      "lat": 13.7701419,
+      "lon": 100.5587031,
+      "tags": {
+        "addr:district": "ดินแดง",
+        "addr:housenumber": "1006",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยประชาสงเคราะห์ 14",
+        "addr:subdistrict": "ดินแดง",
+        "amenity": "dentist",
+        "check_date": "2025-11-24",
+        "check_date:currency:XBT": "2025-11-24",
+        "contact:facebook": "https://www.facebook.com/profile.php?id=61579170895193&rdid=is228mibehJZTfpW",
+        "currency:XBT": "yes",
+        "email": "kasidit_fighter@hotmail.com",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรมก้อนเมฆ",
+        "name:en": "Nimbus Dental Clinic",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "payment:lightning": "yes",
+        "payment:lightning_contactless": "no",
+        "payment:onchain": "no",
+        "phone": "+66 80 959 5444"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13622047393,
+      "lat": 13.7772946,
+      "lon": 100.5792662,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13622047394,
+      "lat": 13.7771554,
+      "lon": 100.579716,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Fun Yim"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13713042804,
+      "lat": 13.6912654,
+      "lon": 100.5031255,
+      "tags": {
+        "addr:district": "บางคอแหลม",
+        "addr:housenumber": "223",
+        "addr:postcode": "10120",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพระรามที่ 3",
+        "addr:subdistrict": "บางโคล่",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "orthodontics",
+        "name": "คลินิกทันตกรรมเออร์เบิน",
+        "name:en": "Urban dental Clinic",
+        "name:th": "คลินิกทันตกรรมเออร์เบิน"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13779695690,
+      "lat": 13.7854426,
+      "lon": 100.4716627,
+      "tags": {
+        "addr:district": "บางพลัด",
+        "addr:housenumber": "900/4",
+        "addr:place": "Susco Square Pinklao",
+        "addr:postcode": "10700",
+        "addr:province": "กรุงเเทพมหานคร",
+        "addr:street": "ถนนบรมราชชนนี",
+        "addr:subdistrict": "บางบำหรุ",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "general;orthodontics;implantology",
+        "name": "World of Smiles 2 (Pinklao) Dental Clinic",
+        "opening_hours": "11:00-19.30",
+        "operator": "คลินิกทันตกรรม เวิลด์ ออฟ สไมล์ 2 (สาขาปิ่นเกล้า)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 321882291,
+      "bounds": {
+        "minlat": 13.7262233,
+        "minlon": 100.5797506,
+        "maxlat": 13.7263512,
+        "maxlon": 100.5798748
+      },
+      "nodes": [
+        3286552815,
+        3286552814,
+        3286552812,
+        3286552813,
+        3286552815
+      ],
+      "geometry": [
+        {
+          "lat": 13.7263512,
+          "lon": 100.5798111
+        },
+        {
+          "lat": 13.7263103,
+          "lon": 100.5798748
+        },
+        {
+          "lat": 13.7262233,
+          "lon": 100.5798159
+        },
+        {
+          "lat": 13.7262627,
+          "lon": 100.5797506
+        },
+        {
+          "lat": 13.7263512,
+          "lon": 100.5798111
+        }
+      ],
+      "tags": {
+        "addr:district": "วัฒนา",
+        "addr:postcode": "10110",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:subdistrict": "คลองตันเหนือ",
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "Thonglor Dental Hospital",
+        "name:th": "ทองหล่อ เดนทัล ฮอสพิทอล",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 324268935,
+      "bounds": {
+        "minlat": 13.7313539,
+        "minlon": 100.5838382,
+        "maxlat": 13.7316122,
+        "maxlon": 100.5841223
+      },
+      "nodes": [
+        3310010289,
+        3310010279,
+        3310010284,
+        3310010276,
+        3310010272,
+        3310010270,
+        3310010267,
+        3310010278,
+        3310010289
+      ],
+      "geometry": [
+        {
+          "lat": 13.7316122,
+          "lon": 100.5839105
+        },
+        {
+          "lat": 13.7315279,
+          "lon": 100.5840054
+        },
+        {
+          "lat": 13.7315589,
+          "lon": 100.5840346
+        },
+        {
+          "lat": 13.7314949,
+          "lon": 100.5841067
+        },
+        {
+          "lat": 13.7314718,
+          "lon": 100.5840849
+        },
+        {
+          "lat": 13.7314385,
+          "lon": 100.5841223
+        },
+        {
+          "lat": 13.7313539,
+          "lon": 100.5840426
+        },
+        {
+          "lat": 13.7315354,
+          "lon": 100.5838382
+        },
+        {
+          "lat": 13.7316122,
+          "lon": 100.5839105
+        }
+      ],
+      "tags": {
+        "addr:district": "วัฒนา",
+        "addr:postcode": "10110",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:subdistrict": "คลองตันเหนือ",
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "Thonglor Dental Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 367977924,
+      "bounds": {
+        "minlat": 13.7728248,
+        "minlon": 100.5728795,
+        "maxlat": 13.7732258,
+        "maxlon": 100.5730447
+      },
+      "nodes": [
+        3718445499,
+        3718445497,
+        3718445475,
+        3718445476,
+        3718445499
+      ],
+      "geometry": [
+        {
+          "lat": 13.7732258,
+          "lon": 100.572902
+        },
+        {
+          "lat": 13.7732181,
+          "lon": 100.5730447
+        },
+        {
+          "lat": 13.7728248,
+          "lon": 100.5730222
+        },
+        {
+          "lat": 13.7728325,
+          "lon": 100.5728795
+        },
+        {
+          "lat": 13.7732258,
+          "lon": 100.572902
+        }
+      ],
+      "tags": {
+        "addr:district": "ดินแดง",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:subdistrict": "ดินแดง",
+        "amenity": "dentist",
+        "building": "yes",
+        "name": "Bangkok International Dental Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 517287785,
+      "bounds": {
+        "minlat": 13.7136005,
+        "minlon": 100.601251,
+        "maxlat": 13.7140106,
+        "maxlon": 100.6015888
+      },
+      "nodes": [
+        5048187533,
+        5048187534,
+        6338020955,
+        6338020954,
+        5048187533
+      ],
+      "geometry": [
+        {
+          "lat": 13.7140106,
+          "lon": 100.6014653
+        },
+        {
+          "lat": 13.7139363,
+          "lon": 100.6015888
+        },
+        {
+          "lat": 13.7136005,
+          "lon": 100.6013744
+        },
+        {
+          "lat": 13.7136748,
+          "lon": 100.601251
+        },
+        {
+          "lat": 13.7140106,
+          "lon": 100.6014653
+        }
+      ],
+      "tags": {
+        "addr:district": "วัฒนา",
+        "addr:postcode": "10110",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอย อ่อนนุช 1/1",
+        "addr:subdistrict": "พระโขนงเหนือ",
+        "amenity": "dentist",
+        "building": "yes",
+        "building:levels": "6",
+        "email": "dental@loxinfo.co.th",
+        "healthcare": "dentist",
+        "name": "Dental Hospital Bangkok",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "phone": "020922000",
+        "website": "http://www.dentalhospitalbangkok.com"
+      }
+    },
+    {
+      "type": "way",
+      "id": 621080184,
+      "bounds": {
+        "minlat": 13.7618764,
+        "minlon": 100.4977515,
+        "maxlat": 13.7620022,
+        "maxlon": 100.4978807
+      },
+      "nodes": [
+        5867273454,
+        5867273456,
+        3150130032,
+        3150130031,
+        5867273454
+      ],
+      "geometry": [
+        {
+          "lat": 13.7618764,
+          "lon": 100.4978485
+        },
+        {
+          "lat": 13.7619707,
+          "lon": 100.4977515
+        },
+        {
+          "lat": 13.7620022,
+          "lon": 100.4977841
+        },
+        {
+          "lat": 13.7619079,
+          "lon": 100.4978807
+        },
+        {
+          "lat": 13.7618764,
+          "lon": 100.4978485
+        }
+      ],
+      "tags": {
+        "addr:district": "พระนคร",
+        "addr:housenumber": "187",
+        "addr:postcode": "10200",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:subdistrict": "ชนะสงคราม",
+        "amenity": "dentist",
+        "building": "retail",
+        "description": "ทำฟัน-ตรวจโรค",
+        "description:en": "Dentist and general practitioner",
+        "healthcare": "dentist",
+        "name": "คลินิกบางลำภู",
+        "name:th": "คลินิกบางลำภู",
+        "short_name:th": "บางลำภู"
+      }
+    },
+    {
+      "type": "way",
+      "id": 661795631,
+      "bounds": {
+        "minlat": 13.8933888,
+        "minlon": 100.5247475,
+        "maxlat": 13.8936282,
+        "maxlon": 100.524891
+      },
+      "nodes": [
+        6195824542,
+        6195824552,
+        6195824538,
+        6195824525,
+        6195824542
+      ],
+      "geometry": [
+        {
+          "lat": 13.8934103,
+          "lon": 100.5247475
+        },
+        {
+          "lat": 13.8936282,
+          "lon": 100.5248328
+        },
+        {
+          "lat": 13.8936067,
+          "lon": 100.524891
+        },
+        {
+          "lat": 13.8933888,
+          "lon": 100.5248057
+        },
+        {
+          "lat": 13.8934103,
+          "lon": 100.5247475
+        }
+      ],
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "way",
+      "id": 673302253,
+      "bounds": {
+        "minlat": 13.7693468,
+        "minlon": 100.5032419,
+        "maxlat": 13.7694564,
+        "maxlon": 100.5033587
+      },
+      "nodes": [
+        6305361969,
+        6305361971,
+        6305361965,
+        6305361963,
+        6305361969
+      ],
+      "geometry": [
+        {
+          "lat": 13.7694341,
+          "lon": 100.5032419
+        },
+        {
+          "lat": 13.7694564,
+          "lon": 100.5032637
+        },
+        {
+          "lat": 13.7693688,
+          "lon": 100.5033587
+        },
+        {
+          "lat": 13.7693468,
+          "lon": 100.5033365
+        },
+        {
+          "lat": 13.7694341,
+          "lon": 100.5032419
+        }
+      ],
+      "tags": {
+        "addr:district": "พระนคร",
+        "addr:housenumber": "347",
+        "addr:postcode": "10200",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนสามเสน",
+        "addr:subdistrict": "วัดสามพระยา",
+        "amenity": "dentist",
+        "building": "retail",
+        "name": "คลินิกกรุงเทพรักษ์ฟัน",
+        "name:en": "Bangkok Dental Clinic",
+        "name:th": "คลินิกกรุงเทพรักษ์ฟัน",
+        "opening_hours": "Mo-Sa 08:30-19:00",
+        "short_name:th": "กรุงเทพรักษ์ฟัน"
+      }
+    },
+    {
+      "type": "way",
+      "id": 676982732,
+      "bounds": {
+        "minlat": 13.7632823,
+        "minlon": 100.5382107,
+        "maxlat": 13.7635538,
+        "maxlon": 100.5384673
+      },
+      "nodes": [
+        6339282701,
+        6339282702,
+        6339282703,
+        6339282704,
+        6339282701
+      ],
+      "geometry": [
+        {
+          "lat": 13.7635538,
+          "lon": 100.5383246
+        },
+        {
+          "lat": 13.7633625,
+          "lon": 100.5382107
+        },
+        {
+          "lat": 13.7632823,
+          "lon": 100.5383534
+        },
+        {
+          "lat": 13.7634736,
+          "lon": 100.5384673
+        },
+        {
+          "lat": 13.7635538,
+          "lon": 100.5383246
+        }
+      ],
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "PC Dental lab"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1099485498,
+      "bounds": {
+        "minlat": 13.5993673,
+        "minlon": 100.6185792,
+        "maxlat": 13.5995187,
+        "maxlon": 100.6187667
+      },
+      "nodes": [
+        10065739604,
+        10065739605,
+        10065739606,
+        10065739607,
+        10065739604
+      ],
+      "geometry": [
+        {
+          "lat": 13.5995187,
+          "lon": 100.6185805
+        },
+        {
+          "lat": 13.5993689,
+          "lon": 100.6185792
+        },
+        {
+          "lat": 13.5993673,
+          "lon": 100.6187654
+        },
+        {
+          "lat": 13.5995171,
+          "lon": 100.6187667
+        },
+        {
+          "lat": 13.5995187,
+          "lon": 100.6185805
+        }
+      ],
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1158992376,
+      "bounds": {
+        "minlat": 13.9349004,
+        "minlon": 100.7384604,
+        "maxlat": 13.935033,
+        "maxlon": 100.7385332
+      },
+      "nodes": [
+        10778077631,
+        10778077632,
+        10778077633,
+        10778077634,
+        10778077631
+      ],
+      "geometry": [
+        {
+          "lat": 13.935033,
+          "lon": 100.7384604
+        },
+        {
+          "lat": 13.9349004,
+          "lon": 100.7384604
+        },
+        {
+          "lat": 13.9349034,
+          "lon": 100.7385332
+        },
+        {
+          "lat": 13.93503,
+          "lon": 100.7385272
+        },
+        {
+          "lat": 13.935033,
+          "lon": 100.7384604
+        }
+      ],
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1211833983,
+      "bounds": {
+        "minlat": 13.7275756,
+        "minlon": 100.5308528,
+        "maxlat": 13.7277034,
+        "maxlon": 100.5310254
+      },
+      "nodes": [
+        5222486468,
+        11227223135,
+        11227223134,
+        5222486471,
+        5222486468
+      ],
+      "geometry": [
+        {
+          "lat": 13.7275756,
+          "lon": 100.5308829
+        },
+        {
+          "lat": 13.727645,
+          "lon": 100.5308528
+        },
+        {
+          "lat": 13.7277034,
+          "lon": 100.5309952
+        },
+        {
+          "lat": 13.727634,
+          "lon": 100.5310254
+        },
+        {
+          "lat": 13.7275756,
+          "lon": 100.5308829
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:housenumber": "128;128/1",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยสีลม 6",
+        "addr:subdistrict": "สุริยวงศ์",
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "เวอร์ไรซัน",
+        "name:en": "Verizon",
+        "name:th": "เวอร์ไรซัน"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1211929065,
+      "bounds": {
+        "minlat": 13.7288726,
+        "minlon": 100.5239682,
+        "maxlat": 13.7289539,
+        "maxlon": 100.5241167
+      },
+      "nodes": [
+        11227957752,
+        11227957750,
+        11227957749,
+        11227957751,
+        11227957752
+      ],
+      "geometry": [
+        {
+          "lat": 13.7289096,
+          "lon": 100.5239682
+        },
+        {
+          "lat": 13.7288726,
+          "lon": 100.5239809
+        },
+        {
+          "lat": 13.728917,
+          "lon": 100.5241167
+        },
+        {
+          "lat": 13.7289539,
+          "lon": 100.5241039
+        },
+        {
+          "lat": 13.7289096,
+          "lon": 100.5239682
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:housenumber": "101/7",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนนเรศ",
+        "addr:subdistrict": "สี่พระยา",
+        "amenity": "dentist",
+        "building": "yes",
+        "building:levels": "4",
+        "healthcare": "dentist",
+        "name": "นเรศทันตแพทย์",
+        "name:en": "Naret Dentist",
+        "name:th": "นเรศทันตแพทย์"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1214032304,
+      "bounds": {
+        "minlat": 13.7298824,
+        "minlon": 100.5236277,
+        "maxlat": 13.7299647,
+        "maxlon": 100.5237864
+      },
+      "nodes": [
+        11247863991,
+        11247863989,
+        11247863988,
+        11247863990,
+        11247863991
+      ],
+      "geometry": [
+        {
+          "lat": 13.7298824,
+          "lon": 100.5236384
+        },
+        {
+          "lat": 13.7299128,
+          "lon": 100.5236277
+        },
+        {
+          "lat": 13.7299647,
+          "lon": 100.5237737
+        },
+        {
+          "lat": 13.7299355,
+          "lon": 100.5237864
+        },
+        {
+          "lat": 13.7298824,
+          "lon": 100.5236384
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:housenumber": "35",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนนเรศ",
+        "addr:subdistrict": "สี่พระยา",
+        "amenity": "dentist",
+        "building": "yes",
+        "building:levels": "3",
+        "contact:facebook": "https://www.facebook.com/p/คลินิก-บางรักทันตกรรม-100063535512858/?paipv=0&eav=AfZjm4VDjtVMHtRa2XjhmTRlgyJWMxLqKtx8rNgNKlsPUsi1MOhP85w8_Qf66yNtZy8&_rdr",
+        "healthcare": "dentist",
+        "name": "คลินิคบางรักทันตกรรม",
+        "name:en": "Bangrak Dental Clinic",
+        "name:th": "คลินิคบางรักทันตกรรม",
+        "phone": "+66 2234 5748"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1216596431,
+      "bounds": {
+        "minlat": 13.8435672,
+        "minlon": 100.653637,
+        "maxlat": 13.843764,
+        "maxlon": 100.6539051
+      },
+      "nodes": [
+        11272504386,
+        11272504387,
+        11272504388,
+        11272504389,
+        11272504386
+      ],
+      "geometry": [
+        {
+          "lat": 13.8437101,
+          "lon": 100.653637
+        },
+        {
+          "lat": 13.843764,
+          "lon": 100.6537908
+        },
+        {
+          "lat": 13.8436233,
+          "lon": 100.6539051
+        },
+        {
+          "lat": 13.8435672,
+          "lon": 100.6536869
+        },
+        {
+          "lat": 13.8437101,
+          "lon": 100.653637
+        }
+      ],
+      "tags": {
+        "addr:district": "คันนายาว",
+        "addr:postcode": "10230",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:subdistrict": "รามอินทรา",
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "ศูนย์ครอบครัวฟันดี"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1217790474,
+      "bounds": {
+        "minlat": 13.7187803,
+        "minlon": 100.5385715,
+        "maxlat": 13.718867,
+        "maxlon": 100.5386869
+      },
+      "nodes": [
+        11283670836,
+        11283670834,
+        11283670833,
+        11283670835,
+        11283670836
+      ],
+      "geometry": [
+        {
+          "lat": 13.7188123,
+          "lon": 100.5385715
+        },
+        {
+          "lat": 13.7187803,
+          "lon": 100.53859
+        },
+        {
+          "lat": 13.7188355,
+          "lon": 100.5386869
+        },
+        {
+          "lat": 13.718867,
+          "lon": 100.538666
+        },
+        {
+          "lat": 13.7188123,
+          "lon": 100.5385715
+        }
+      ],
+      "tags": {
+        "addr:district": "สาทร",
+        "addr:postcode": "10120",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนสวนพลู",
+        "addr:subdistrict": "ทุ่งมหาเมฆ",
+        "amenity": "dentist",
+        "building": "yes",
+        "building:levels": "6",
+        "healthcare": "dentist",
+        "name": "งามพรรณ์ ทันตกรรม",
+        "name:en": "Ngamphan Dental Clinic",
+        "name:th": "งามพรรณ์ ทันตกรรม"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1217861741,
+      "bounds": {
+        "minlat": 13.7176449,
+        "minlon": 100.539281,
+        "maxlat": 13.7177414,
+        "maxlon": 100.5394157
+      },
+      "nodes": [
+        11284395313,
+        11284395311,
+        11284395310,
+        11284395312,
+        11284395313
+      ],
+      "geometry": [
+        {
+          "lat": 13.7176778,
+          "lon": 100.539281
+        },
+        {
+          "lat": 13.7176449,
+          "lon": 100.5393002
+        },
+        {
+          "lat": 13.7177085,
+          "lon": 100.5394157
+        },
+        {
+          "lat": 13.7177414,
+          "lon": 100.5393966
+        },
+        {
+          "lat": 13.7176778,
+          "lon": 100.539281
+        }
+      ],
+      "tags": {
+        "addr:district": "สาทร",
+        "addr:housenumber": "614",
+        "addr:postcode": "10120",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนสวนพลู",
+        "addr:subdistrict": "ทุ่งมหาเมฆ",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "2",
+        "healthcare": "dentist",
+        "name": "ทันตพร",
+        "name:en": "Tantaphorn",
+        "name:th": "ทันตพร"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1221017131,
+      "bounds": {
+        "minlat": 13.7285858,
+        "minlon": 100.5351906,
+        "maxlat": 13.7287482,
+        "maxlon": 100.5352764
+      },
+      "nodes": [
+        11314512443,
+        11314512441,
+        11314512440,
+        11314512442,
+        11314512443
+      ],
+      "geometry": [
+        {
+          "lat": 13.7287482,
+          "lon": 100.535219
+        },
+        {
+          "lat": 13.7287381,
+          "lon": 100.5351906
+        },
+        {
+          "lat": 13.7285858,
+          "lon": 100.535248
+        },
+        {
+          "lat": 13.7285959,
+          "lon": 100.5352764
+        },
+        {
+          "lat": 13.7287482,
+          "lon": 100.535219
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:district:en": "Bang Rak",
+        "addr:district:th": "บางรัก",
+        "addr:housenumber": "175",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนสีลม",
+        "addr:subdistrict": "สีลม",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "2",
+        "healthcare": "dentist",
+        "name": "Silom Family"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1222436240,
+      "bounds": {
+        "minlat": 13.7348695,
+        "minlon": 100.52457,
+        "maxlat": 13.73497,
+        "maxlon": 100.5247098
+      },
+      "nodes": [
+        11337416668,
+        11337416666,
+        11337416665,
+        11337416667,
+        11337416668
+      ],
+      "geometry": [
+        {
+          "lat": 13.73497,
+          "lon": 100.5245842
+        },
+        {
+          "lat": 13.7348908,
+          "lon": 100.52457
+        },
+        {
+          "lat": 13.7348695,
+          "lon": 100.5246957
+        },
+        {
+          "lat": 13.7349487,
+          "lon": 100.5247098
+        },
+        {
+          "lat": 13.73497,
+          "lon": 100.5245842
+        }
+      ],
+      "tags": {
+        "addr:district": "ปทุมวัน",
+        "addr:housenumber": "357;357/1",
+        "addr:postcode": "10330",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยจุฬาลงกรณ์ 9",
+        "addr:subdistrict": "วังใหม่",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "3",
+        "healthcare": "dentist",
+        "name": "คลินิกจุฬาซอย 9",
+        "name:en": "Chula Soi 9 Clinic",
+        "name:th": "คลินิกจุฬาซอย 9",
+        "phone": "+66 2215 4611"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1224696779,
+      "bounds": {
+        "minlat": 13.7277466,
+        "minlon": 100.5362812,
+        "maxlat": 13.7278368,
+        "maxlon": 100.536429
+      },
+      "nodes": [
+        11357610569,
+        11357598467,
+        11357598466,
+        11357598468,
+        11357610569
+      ],
+      "geometry": [
+        {
+          "lat": 13.7277806,
+          "lon": 100.5362812
+        },
+        {
+          "lat": 13.7277466,
+          "lon": 100.5362965
+        },
+        {
+          "lat": 13.7278028,
+          "lon": 100.536429
+        },
+        {
+          "lat": 13.7278368,
+          "lon": 100.5364137
+        },
+        {
+          "lat": 13.7277806,
+          "lon": 100.5362812
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:district:en": "Bang Rak",
+        "addr:district:th": "บางรัก",
+        "addr:housenumber": "3/5",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนศาลาแดง",
+        "addr:subdistrict": "สีลม",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "5",
+        "healthcare": "dentist",
+        "name": "Dr. Smile"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1232069686,
+      "bounds": {
+        "minlat": 13.7223908,
+        "minlon": 100.5163823,
+        "maxlat": 13.7224464,
+        "maxlon": 100.516553
+      },
+      "nodes": [
+        11427927494,
+        11427927492,
+        11427927491,
+        11427927493,
+        11427927494
+      ],
+      "geometry": [
+        {
+          "lat": 13.7224276,
+          "lon": 100.5163823
+        },
+        {
+          "lat": 13.7223908,
+          "lon": 100.5163867
+        },
+        {
+          "lat": 13.7224096,
+          "lon": 100.516553
+        },
+        {
+          "lat": 13.7224464,
+          "lon": 100.5165486
+        },
+        {
+          "lat": 13.7224276,
+          "lon": 100.5163823
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:housenumber": "1358",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนเจริญกรุง",
+        "addr:subdistrict": "บางรัก",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "4",
+        "healthcare": "dentist",
+        "name": "สีลมทันตแพทย์",
+        "name:th": "สีลมทันตแพทย์",
+        "opening_hours": "Mo-Su 09:00-20:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234233403,
+      "bounds": {
+        "minlat": 13.7271901,
+        "minlon": 100.5332383,
+        "maxlat": 13.7272793,
+        "maxlon": 100.5333873
+      },
+      "nodes": [
+        11454961454,
+        11454824917,
+        11454824916,
+        11454961453,
+        11454961454
+      ],
+      "geometry": [
+        {
+          "lat": 13.7271901,
+          "lon": 100.533253
+        },
+        {
+          "lat": 13.7272235,
+          "lon": 100.5332383
+        },
+        {
+          "lat": 13.7272793,
+          "lon": 100.5333726
+        },
+        {
+          "lat": 13.7272459,
+          "lon": 100.5333873
+        },
+        {
+          "lat": 13.7271901,
+          "lon": 100.533253
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:district:en": "Bang Rak",
+        "addr:district:th": "บางรัก",
+        "addr:housenumber": "2/6",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนคอนแวนต์",
+        "addr:subdistrict": "สีลม",
+        "amenity": "dentist",
+        "building": "house",
+        "building:levels": "5",
+        "contact:facebook": "https://www.facebook.com/DentalAlldent",
+        "email": "alldentofficial@gmail.com",
+        "healthcare": "dentist",
+        "name": "All Dent",
+        "phone": "+66 85 182 3338"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234514596,
+      "bounds": {
+        "minlat": 13.726901,
+        "minlon": 100.5421792,
+        "maxlat": 13.7270119,
+        "maxlon": 100.5423167
+      },
+      "nodes": [
+        11458604505,
+        11458604506,
+        11458604507,
+        11458604508,
+        11458604505
+      ],
+      "geometry": [
+        {
+          "lat": 13.7270119,
+          "lon": 100.5422085
+        },
+        {
+          "lat": 13.7269471,
+          "lon": 100.5421792
+        },
+        {
+          "lat": 13.726901,
+          "lon": 100.5422875
+        },
+        {
+          "lat": 13.7269658,
+          "lon": 100.5423167
+        },
+        {
+          "lat": 13.7270119,
+          "lon": 100.5422085
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:district:en": "Bang Rak",
+        "addr:district:th": "บางรัก",
+        "addr:flats": "1010/18-20",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพระรามที่ 4",
+        "addr:subdistrict": "สีลม",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "4",
+        "email": "dentacareclinc@hotmail.com",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรม เดนต้าแคร์",
+        "name:en": "Denta Care Clinic",
+        "name:th": "คลินิกทันตกรรม เดนต้าแคร์",
+        "phone": "+66 2-2357755",
+        "website": "https://www.dentacareclinic.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1235114647,
+      "bounds": {
+        "minlat": 13.8454123,
+        "minlon": 100.6485795,
+        "maxlat": 13.84572,
+        "maxlon": 100.6488478
+      },
+      "nodes": [
+        11464784460,
+        11464784465,
+        11464784461,
+        11464784462,
+        11464784463,
+        11464784464,
+        11464784460
+      ],
+      "geometry": [
+        {
+          "lat": 13.84572,
+          "lon": 100.6486733
+        },
+        {
+          "lat": 13.845561,
+          "lon": 100.6485848
+        },
+        {
+          "lat": 13.8455515,
+          "lon": 100.6485795
+        },
+        {
+          "lat": 13.8454555,
+          "lon": 100.6486388
+        },
+        {
+          "lat": 13.8454123,
+          "lon": 100.6487247
+        },
+        {
+          "lat": 13.8456275,
+          "lon": 100.6488478
+        },
+        {
+          "lat": 13.84572,
+          "lon": 100.6486733
+        }
+      ],
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "เดนเทลอิมเมจ",
+        "name:en": "Dental Image",
+        "name:th": "เดนเทลอิมเมจ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1237710702,
+      "bounds": {
+        "minlat": 13.725691,
+        "minlon": 100.528647,
+        "maxlat": 13.7258451,
+        "maxlon": 100.5288352
+      },
+      "nodes": [
+        11496549783,
+        11496549781,
+        11496549780,
+        11497295506,
+        11496549782,
+        11496549783
+      ],
+      "geometry": [
+        {
+          "lat": 13.7257793,
+          "lon": 100.528647
+        },
+        {
+          "lat": 13.725691,
+          "lon": 100.5286892
+        },
+        {
+          "lat": 13.7257568,
+          "lon": 100.5288352
+        },
+        {
+          "lat": 13.725795,
+          "lon": 100.5288169
+        },
+        {
+          "lat": 13.7258451,
+          "lon": 100.528793
+        },
+        {
+          "lat": 13.7257793,
+          "lon": 100.528647
+        }
+      ],
+      "tags": {
+        "addr:district": "บางรัก",
+        "addr:district:en": "Bang Rak",
+        "addr:district:th": "บางรัก",
+        "addr:housenumber": "53;55",
+        "addr:postcode": "10500",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนนราธิวาสราชนครินทร์",
+        "addr:subdistrict": "สีลม",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "8",
+        "healthcare": "dentist",
+        "name": "สีลม เดนทัล",
+        "name:en": "Silom Dentral",
+        "name:th": "สีลม เดนทัล"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1242704213,
+      "bounds": {
+        "minlat": 13.7442483,
+        "minlon": 100.5429068,
+        "maxlat": 13.7444145,
+        "maxlon": 100.5430139
+      },
+      "nodes": [
+        11548709183,
+        11548709196,
+        11548709194,
+        11548709184,
+        11548709185,
+        11548709186,
+        11548709183
+      ],
+      "geometry": [
+        {
+          "lat": 13.7444145,
+          "lon": 100.5429335
+        },
+        {
+          "lat": 13.7443612,
+          "lon": 100.5429241
+        },
+        {
+          "lat": 13.7443289,
+          "lon": 100.5429185
+        },
+        {
+          "lat": 13.7442616,
+          "lon": 100.5429068
+        },
+        {
+          "lat": 13.7442483,
+          "lon": 100.5429872
+        },
+        {
+          "lat": 13.7444015,
+          "lon": 100.5430139
+        },
+        {
+          "lat": 13.7444145,
+          "lon": 100.5429335
+        }
+      ],
+      "tags": {
+        "addr:district": "ปทุมวัน",
+        "addr:postcode": "10330",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:subdistrict": "ลุมพินี",
+        "amenity": "dentist",
+        "building": "retail",
+        "building:levels": "5",
+        "healthcare": "dentist",
+        "name": "ชิดลม สกายเทรน",
+        "name:en": "Chit Lom Skytrain",
+        "name:th": "ชิดลม สกายเทรน"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1284589947,
+      "bounds": {
+        "minlat": 13.7337394,
+        "minlon": 100.5140803,
+        "maxlat": 13.733808,
+        "maxlon": 100.5142437
+      },
+      "nodes": [
+        11917431826,
+        11917431832,
+        11917431833,
+        11917431827,
+        11917431826
+      ],
+      "geometry": [
+        {
+          "lat": 13.7337691,
+          "lon": 100.5140803
+        },
+        {
+          "lat": 13.7337394,
+          "lon": 100.5140883
+        },
+        {
+          "lat": 13.7337789,
+          "lon": 100.5142437
+        },
+        {
+          "lat": 13.733808,
+          "lon": 100.5142342
+        },
+        {
+          "lat": 13.7337691,
+          "lon": 100.5140803
+        }
+      ],
+      "tags": {
+        "addr:district": "สัมพันธวงศ์",
+        "addr:postcode": "10100",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:subdistrict": "ตลาดน้อย",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "3",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1287694463,
+      "bounds": {
+        "minlat": 13.7147275,
+        "minlon": 100.5465617,
+        "maxlat": 13.7152056,
+        "maxlon": 100.546896
+      },
+      "nodes": [
+        11942300197,
+        11942300198,
+        11942300191,
+        11942300199,
+        11942300193,
+        11942300194,
+        11942300195,
+        11942300196,
+        11942300197
+      ],
+      "geometry": [
+        {
+          "lat": 13.7147615,
+          "lon": 100.5465617
+        },
+        {
+          "lat": 13.7147275,
+          "lon": 100.5465954
+        },
+        {
+          "lat": 13.7150417,
+          "lon": 100.546896
+        },
+        {
+          "lat": 13.7152056,
+          "lon": 100.5467046
+        },
+        {
+          "lat": 13.7151488,
+          "lon": 100.5466535
+        },
+        {
+          "lat": 13.7151602,
+          "lon": 100.5466397
+        },
+        {
+          "lat": 13.7150792,
+          "lon": 100.5465743
+        },
+        {
+          "lat": 13.7149279,
+          "lon": 100.5467327
+        },
+        {
+          "lat": 13.7147615,
+          "lon": 100.5465617
+        }
+      ],
+      "tags": {
+        "addr:district": "ยานนาวา",
+        "addr:housenumber": "31",
+        "addr:postcode": "10120",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนเย็นอากาศ",
+        "addr:subdistrict": "ช่องนนทรี",
+        "amenity": "dentist",
+        "building": "house",
+        "healthcare": "dentist",
+        "name": "Tooth Therapy Dental Clinic",
+        "name:en": "Tooth Therapy Dental Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1288203533,
+      "bounds": {
+        "minlat": 13.7383826,
+        "minlon": 100.5513732,
+        "maxlat": 13.7385479,
+        "maxlon": 100.5518217
+      },
+      "nodes": [
+        6559871434,
+        11946540982,
+        11946540983,
+        11946540984,
+        6559871434
+      ],
+      "geometry": [
+        {
+          "lat": 13.7385377,
+          "lon": 100.5513732
+        },
+        {
+          "lat": 13.7383826,
+          "lon": 100.551377
+        },
+        {
+          "lat": 13.7383929,
+          "lon": 100.5518217
+        },
+        {
+          "lat": 13.7385479,
+          "lon": 100.5518179
+        },
+        {
+          "lat": 13.7385377,
+          "lon": 100.5513732
+        }
+      ],
+      "tags": {
+        "addr:district": "คลองเตย",
+        "addr:housenumber": "98",
+        "addr:postcode": "10110",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนดวงพิทักษ์",
+        "addr:subdistrict": "คลองเตย",
+        "amenity": "dentist",
+        "building": "yes",
+        "description": "Thailand's specialized dental hospital. Day care and in-patient dental services. Dental implant, cosmetic dentistry and orthodontic braces specialist center",
+        "email": "contact@dentalhospitalthailand.com",
+        "emergency": "yes",
+        "healthcare": "dentist;hospital",
+        "healthcare:speciality": "cosmetic_dentistry;dental_oral_maxillo_facial_surgery;dentist;dentistry;dental;denturist;dental_surgery;dental_hospital;oral_surgery;implantology;orthodontics",
+        "internet_access": "yes",
+        "level": "8",
+        "name": "โรงพยาบาลฟัน กรุงเทพ อินเตอร์เนชั่นแนล",
+        "name:ar": "مستشفى بانكوك الدولي لطب الأسنان",
+        "name:en": "Bangkok International Dental Hospital",
+        "name:th": "โรงพยาบาลฟัน กรุงเทพ อินเตอร์เนชั่นแนล",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "operator": "โรงพยาบาลฟัน กรุงเทพ อินเตอร์เนชั่นแนล;พยาบาลฟัน กรุงเทพ อินเตอร์เนชั่นแนล",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "phone": "+66955171587",
+        "website": "https://dentalhospitalthailand.com;https://dentalhospitalthailand.com/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1305599189,
+      "bounds": {
+        "minlat": 13.7395373,
+        "minlon": 100.5137672,
+        "maxlat": 13.7396148,
+        "maxlon": 100.5138961
+      },
+      "nodes": [
+        12092209546,
+        12092209542,
+        12092209541,
+        12092209545,
+        12092209546
+      ],
+      "geometry": [
+        {
+          "lat": 13.7396148,
+          "lon": 100.5137807
+        },
+        {
+          "lat": 13.7395699,
+          "lon": 100.5137672
+        },
+        {
+          "lat": 13.7395373,
+          "lon": 100.5138826
+        },
+        {
+          "lat": 13.7395822,
+          "lon": 100.5138961
+        },
+        {
+          "lat": 13.7396148,
+          "lon": 100.5137807
+        }
+      ],
+      "tags": {
+        "addr:district": "ป้อมปราบศัตรูพ่าย",
+        "addr:housenumber": "100-102",
+        "addr:postcode": "10100",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยนานา",
+        "addr:subdistrict": "ป้อมปราบ",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "3",
+        "healthcare": "dentist",
+        "name": "ดอกเตอร์หอม",
+        "name:th": "ดอกเตอร์หอม"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1326434772,
+      "bounds": {
+        "minlat": 13.7622061,
+        "minlon": 100.5558826,
+        "maxlat": 13.7623618,
+        "maxlon": 100.5559802
+      },
+      "nodes": [
+        12272816376,
+        12272816377,
+        12272816378,
+        12272816379,
+        12272816376
+      ],
+      "geometry": [
+        {
+          "lat": 13.7623618,
+          "lon": 100.5559236
+        },
+        {
+          "lat": 13.7622218,
+          "lon": 100.5558826
+        },
+        {
+          "lat": 13.7622061,
+          "lon": 100.5559391
+        },
+        {
+          "lat": 13.7623462,
+          "lon": 100.5559802
+        },
+        {
+          "lat": 13.7623618,
+          "lon": 100.5559236
+        }
+      ],
+      "tags": {
+        "addr:district": "ดินแดง",
+        "addr:housenumber": "3",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยประชาสงเคราะห์ 2",
+        "addr:subdistrict": "ดินแดง",
+        "amenity": "dentist",
+        "building": "yes",
+        "building:levels": "4",
+        "healthcare": "dentist",
+        "name": "คลีนิคทันตกรรมทรูเด้นท์",
+        "name:th": "คลีนิคทันตกรรมทรูเด้นท์"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1326437362,
+      "bounds": {
+        "minlat": 13.7618702,
+        "minlon": 100.5561775,
+        "maxlat": 13.7620203,
+        "maxlon": 100.5562836
+      },
+      "nodes": [
+        12272840110,
+        12272838123,
+        12272838122,
+        12272840109,
+        12272840110
+      ],
+      "geometry": [
+        {
+          "lat": 13.7620203,
+          "lon": 100.5562217
+        },
+        {
+          "lat": 13.7620005,
+          "lon": 100.5562836
+        },
+        {
+          "lat": 13.7618702,
+          "lon": 100.5562394
+        },
+        {
+          "lat": 13.76189,
+          "lon": 100.5561775
+        },
+        {
+          "lat": 13.7620203,
+          "lon": 100.5562217
+        }
+      ],
+      "tags": {
+        "addr:district": "ดินแดง",
+        "addr:housenumber": "28-30",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยประชาสงเคราะห์ 2",
+        "addr:subdistrict": "ดินแดง",
+        "amenity": "dentist",
+        "building": "yes",
+        "building:levels": "2",
+        "healthcare": "dentist",
+        "name": "คลินิกทันตกรรมสุทธิพร",
+        "name:th": "คลินิกทันตกรรมสุทธิพร"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1330629057,
+      "bounds": {
+        "minlat": 13.7610747,
+        "minlon": 100.5586281,
+        "maxlat": 13.7612154,
+        "maxlon": 100.5587083
+      },
+      "nodes": [
+        12311799778,
+        12311799774,
+        12311799777,
+        12311799779,
+        12311799778
+      ],
+      "geometry": [
+        {
+          "lat": 13.7612154,
+          "lon": 100.5586727
+        },
+        {
+          "lat": 13.7612038,
+          "lon": 100.5587083
+        },
+        {
+          "lat": 13.7610747,
+          "lon": 100.5586636
+        },
+        {
+          "lat": 13.7610864,
+          "lon": 100.5586281
+        },
+        {
+          "lat": 13.7612154,
+          "lon": 100.5586727
+        }
+      ],
+      "tags": {
+        "addr:district": "ดินแดง",
+        "addr:housenumber": "526/3",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยประชาสงเคราะห์ 2",
+        "addr:subdistrict": "ดินแดง",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "4",
+        "healthcare": "dentist",
+        "name": "ประชาสงเคราะห์ทันตกรรม",
+        "name:th": "ประชาสงเคราะห์ทันตกรรม"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1352544946,
+      "bounds": {
+        "minlat": 13.6754786,
+        "minlon": 100.5452301,
+        "maxlat": 13.6757965,
+        "maxlon": 100.5456133
+      },
+      "nodes": [
+        12514366820,
+        12514366821,
+        12514366822,
+        12514366823,
+        12514366820
+      ],
+      "geometry": [
+        {
+          "lat": 13.6757965,
+          "lon": 100.5453743
+        },
+        {
+          "lat": 13.675612,
+          "lon": 100.5452301
+        },
+        {
+          "lat": 13.6754786,
+          "lon": 100.5455367
+        },
+        {
+          "lat": 13.6756342,
+          "lon": 100.5456133
+        },
+        {
+          "lat": 13.6757965,
+          "lon": 100.5453743
+        }
+      ],
+      "tags": {
+        "addr:district": "ยานนาวา",
+        "addr:postcode": "10120",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพระรามที่ 3",
+        "addr:subdistrict": "บางโพงพาง",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "6",
+        "healthcare": "dentist",
+        "name": "Sound"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1360223581,
+      "bounds": {
+        "minlat": 13.6762668,
+        "minlon": 100.6082693,
+        "maxlat": 13.6764258,
+        "maxlon": 100.6084335
+      },
+      "nodes": [
+        12591780882,
+        12591780883,
+        12591780884,
+        12591780885,
+        12591780882
+      ],
+      "geometry": [
+        {
+          "lat": 13.6764258,
+          "lon": 100.6083168
+        },
+        {
+          "lat": 13.6763132,
+          "lon": 100.6082693
+        },
+        {
+          "lat": 13.6762668,
+          "lon": 100.608386
+        },
+        {
+          "lat": 13.6763793,
+          "lon": 100.6084335
+        },
+        {
+          "lat": 13.6764258,
+          "lon": 100.6083168
+        }
+      ],
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentistry",
+        "name": "Dental Factory Clinic",
+        "opening_hours": "09:00-20:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1364066292,
+      "bounds": {
+        "minlat": 13.7776862,
+        "minlon": 100.5610718,
+        "maxlat": 13.7778123,
+        "maxlon": 100.5611114
+      },
+      "nodes": [
+        12630716269,
+        12630716267,
+        12630716266,
+        12630716268,
+        12630716269
+      ],
+      "geometry": [
+        {
+          "lat": 13.7778115,
+          "lon": 100.5611114
+        },
+        {
+          "lat": 13.7778123,
+          "lon": 100.5610747
+        },
+        {
+          "lat": 13.777687,
+          "lon": 100.5610718
+        },
+        {
+          "lat": 13.7776862,
+          "lon": 100.5611085
+        },
+        {
+          "lat": 13.7778115,
+          "lon": 100.5611114
+        }
+      ],
+      "tags": {
+        "addr:district": "ดินแดง",
+        "addr:housenumber": "185/5",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยวิภาวดีรังสิต 2",
+        "addr:subdistrict": "รัชดาภิเษก",
+        "amenity": "dentist",
+        "building": "house",
+        "building:levels": "3",
+        "healthcare": "dentist",
+        "name": "Smile Around"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1365544184,
+      "bounds": {
+        "minlat": 13.7759983,
+        "minlon": 100.5616417,
+        "maxlat": 13.7761102,
+        "maxlon": 100.5618007
+      },
+      "nodes": [
+        12645531704,
+        12645531705,
+        12645531706,
+        12645531707,
+        12645531708,
+        12645531709,
+        12645531710,
+        12645531711,
+        12645531704
+      ],
+      "geometry": [
+        {
+          "lat": 13.7760936,
+          "lon": 100.5616417
+        },
+        {
+          "lat": 13.7759983,
+          "lon": 100.5616575
+        },
+        {
+          "lat": 13.7760153,
+          "lon": 100.5617655
+        },
+        {
+          "lat": 13.7760389,
+          "lon": 100.5617615
+        },
+        {
+          "lat": 13.776045,
+          "lon": 100.5618007
+        },
+        {
+          "lat": 13.7760794,
+          "lon": 100.561795
+        },
+        {
+          "lat": 13.7760729,
+          "lon": 100.5617537
+        },
+        {
+          "lat": 13.7761102,
+          "lon": 100.5617475
+        },
+        {
+          "lat": 13.7760936,
+          "lon": 100.5616417
+        }
+      ],
+      "tags": {
+        "addr:district": "ดินแดง",
+        "addr:housenumber": "75",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ซอยประชาสงเคราะห์ 27",
+        "addr:subdistrict": "รัชดาภิเษก",
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "เด็นทัล ทรัส"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1421733448,
+      "bounds": {
+        "minlat": 13.990557,
+        "minlon": 100.6428418,
+        "maxlat": 13.9906418,
+        "maxlon": 100.6429193
+      },
+      "nodes": [
+        13065185630,
+        13065185631,
+        13065185632,
+        13065185633,
+        13065185630
+      ],
+      "geometry": [
+        {
+          "lat": 13.9906297,
+          "lon": 100.6428418
+        },
+        {
+          "lat": 13.9906418,
+          "lon": 100.6429043
+        },
+        {
+          "lat": 13.9905692,
+          "lon": 100.6429193
+        },
+        {
+          "lat": 13.990557,
+          "lon": 100.6428568
+        },
+        {
+          "lat": 13.9906297,
+          "lon": 100.6428418
+        }
+      ],
+      "tags": {
+        "addr:district": "Thanyaburi",
+        "addr:housenumber": "555/1",
+        "addr:place": "Phra Rup Khlong 2 Market",
+        "addr:postcode": "12130",
+        "addr:province": "Pathum Thani",
+        "addr:street": "Rangsit – Nakhon Nayok Rd",
+        "addr:subdistrict": "Prachathipat",
+        "amenity": "dentist",
+        "branch": "Rangsit Klong 2",
+        "building": "yes",
+        "health_specialty:implant_dentistry": "yes",
+        "health_specialty:orthodontics": "yes",
+        "healthcare": "dentist",
+        "healthcare:speciality": "stomatology;bridge;crown;dental_sealant;prosthetics;retainer_hawley;retainer_metal;scaling;veneer;whitening;implants;orthodontics",
+        "name": "Deezy Dental Home",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "operator": "Deezy Dental Home",
+        "operator:website": "https://hdmall.co.th/deezy-dental-home",
+        "phone": "+66911177713",
+        "website": "https://www.gowabi.com/en/provider/deezy-dental-home-rangsit-klong-2-branch"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1427703279,
+      "bounds": {
+        "minlat": 13.777174,
+        "minlon": 100.5434421,
+        "maxlat": 13.7772923,
+        "maxlon": 100.5435846
+      },
+      "nodes": [
+        13125019095,
+        13125019091,
+        13125019090,
+        13125019094,
+        13125019095
+      ],
+      "geometry": [
+        {
+          "lat": 13.777226,
+          "lon": 100.5434421
+        },
+        {
+          "lat": 13.7772923,
+          "lon": 100.5434686
+        },
+        {
+          "lat": 13.7772406,
+          "lon": 100.5435846
+        },
+        {
+          "lat": 13.777174,
+          "lon": 100.543557
+        },
+        {
+          "lat": 13.777226,
+          "lon": 100.5434421
+        }
+      ],
+      "tags": {
+        "addr:district": "พญาไท",
+        "addr:housenumber": "1151-1153",
+        "addr:postcode": "10400",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนพหลโยธิน",
+        "addr:subdistrict": "สามเสนใน",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "3",
+        "healthcare": "dentist",
+        "name": "Gentle Smile"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1452376451,
+      "bounds": {
+        "minlat": 13.7793713,
+        "minlon": 100.5446691,
+        "maxlat": 13.7794715,
+        "maxlon": 100.5448023
+      },
+      "nodes": [
+        13319508371,
+        13319508374,
+        13319508375,
+        13319508376,
+        13319508371
+      ],
+      "geometry": [
+        {
+          "lat": 13.7794715,
+          "lon": 100.5446819
+        },
+        {
+          "lat": 13.7794365,
+          "lon": 100.5446691
+        },
+        {
+          "lat": 13.7793713,
+          "lon": 100.5447884
+        },
+        {
+          "lat": 13.7794064,
+          "lon": 100.5448023
+        },
+        {
+          "lat": 13.7794715,
+          "lon": 100.5446819
+        }
+      ],
+      "tags": {
+        "amenity": "dentist",
+        "building": "commercial",
+        "healthcare": "dentist",
+        "name": "Smile Society"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1466729795,
+      "bounds": {
+        "minlat": 13.7530659,
+        "minlon": 100.5022332,
+        "maxlat": 13.753122,
+        "maxlon": 100.5023756
+      },
+      "nodes": [
+        13452362178,
+        13452416563,
+        13452416562,
+        13452362181,
+        13452362183,
+        13452362178
+      ],
+      "geometry": [
+        {
+          "lat": 13.7531053,
+          "lon": 100.5023756
+        },
+        {
+          "lat": 13.7530659,
+          "lon": 100.5023697
+        },
+        {
+          "lat": 13.7530834,
+          "lon": 100.5022332
+        },
+        {
+          "lat": 13.753122,
+          "lon": 100.5022381
+        },
+        {
+          "lat": 13.753109,
+          "lon": 100.5023525
+        },
+        {
+          "lat": 13.7531053,
+          "lon": 100.5023756
+        }
+      ],
+      "tags": {
+        "addr:district": "พระนคร",
+        "addr:housenumber": "38",
+        "addr:postcode": "10200",
+        "addr:province": "กรุงเทพมหานคร",
+        "addr:street": "ถนนศิริพงษ์",
+        "addr:subdistrict": "สำราญราษฎร์",
+        "amenity": "dentist",
+        "building": "commercial",
+        "building:levels": "3",
+        "healthcare": "dentist",
+        "name": "จงดีคลินิกทันตกรรม",
+        "name:th": "จงดีคลินิกทันตกรรม"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1470019182,
+      "bounds": {
+        "minlat": 13.7664096,
+        "minlon": 100.5388532,
+        "maxlat": 13.7665113,
+        "maxlon": 100.5389803
+      },
+      "nodes": [
+        13481677047,
+        13481677048,
+        13481677049,
+        13481677050,
+        13481677047
+      ],
+      "geometry": [
+        {
+          "lat": 13.7665113,
+          "lon": 100.5388827
+        },
+        {
+          "lat": 13.766457,
+          "lon": 100.5389803
+        },
+        {
+          "lat": 13.7664096,
+          "lon": 100.5389534
+        },
+        {
+          "lat": 13.7664634,
+          "lon": 100.5388532
+        },
+        {
+          "lat": 13.7665113,
+          "lon": 100.5388827
+        }
+      ],
+      "tags": {
+        "amenity": "dentist",
+        "building": "industrial",
+        "healthcare": "dentist",
+        "name": "Pro Dental Clinic",
+        "name:en": "Pro Dental Clinic"
+      }
+    }
+  ]
+}

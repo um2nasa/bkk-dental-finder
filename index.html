@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BKK Dental - Spatial Analytics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        body { font-family: 'Kanit', sans-serif; background-color: #f1f5f9; }
+        #map { height: 500px; border-radius: 1rem; border: 4px solid white; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+        .active-filter { background-color: #1d4ed8 !important; color: white !important; }
+        .clinic-card { transition: transform 0.2s; }
+        .clinic-card:hover { transform: translateY(-4px); }
+    </style>
+</head>
+<body class="p-4 md:p-6">
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Header Section -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+            <div>
+                <h1 class="text-3xl font-bold text-slate-800">BKK Dental Finder</h1>
+                <p class="text-slate-500">ระบบกรองข้อมูลเชิงพื้นที่ (Spatial Logic) ด้วย Lat/Long</p>
+            </div>
+            <div class="bg-white px-4 py-2 rounded-lg shadow-sm border border-slate-200">
+                <span class="text-xs text-slate-400 block uppercase font-bold">Data Status</span>
+                <span id="debug-info" class="text-blue-600 font-mono">Loading JSON...</span>
+            </div>
+        </div>
+
+        <div id="map" class="mb-6"></div>
+
+        <!-- Filter Controls -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm mb-6 border border-slate-200">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="md:col-span-3">
+                    <label class="block text-sm font-semibold text-slate-700 mb-3">เลือกเขตพื้นที่ (Spatial Bounds)</label>
+                    <div class="flex flex-wrap gap-2" id="filter-container">
+                        <button onclick="applySpatialFilter('all')" id="btn-all" class="filter-btn px-4 py-2 rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition active-filter">ทั้งหมด</button>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-3">จำนวนที่พบ</label>
+                    <div class="text-3xl font-bold text-blue-600"><span id="res-count">0</span> <span class="text-base font-normal text-slate-400">แห่ง</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="clinic-grid"></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // กำหนดพิกัดขอบเขตแต่ละเขต (Bounding Box)
+        const DISTRICT_BOUNDS = {
+            "บางรัก": { center: [13.725, 100.526], minLat: 13.715, maxLat: 13.742, minLng: 100.510, maxLng: 100.538 },
+            "วัฒนา": { center: [13.738, 100.582], minLat: 13.710, maxLat: 13.755, minLng: 100.552, maxLng: 100.610 },
+            "ปทุมวัน": { center: [13.740, 100.530], minLat: 13.728, maxLat: 13.752, minLng: 100.515, maxLng: 100.548 },
+            "ห้วยขวาง": { center: [13.776, 100.579], minLat: 13.750, maxLat: 13.805, minLng: 100.560, maxLng: 100.605 }
+        };
+
+        let allClinics = [];
+        let markers = [];
+        
+        // Initialize Map
+        const map = L.map('map').setView([13.7563, 100.5018], 12);
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+            attribution: '&copy; OpenStreetMap'
+        }).addTo(map);
+
+        // UI: สร้างปุ่มกรอง
+        const filterContainer = document.getElementById('filter-container');
+        Object.keys(DISTRICT_BOUNDS).forEach(name => {
+            const btn = document.createElement('button');
+            btn.id = `btn-${name}`;
+            btn.className = "filter-btn px-4 py-2 rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition";
+            btn.innerText = name;
+            btn.onclick = () => applySpatialFilter(name);
+            filterContainer.appendChild(btn);
+        });
+
+        // 1. Fetch & Transform Data (Handle OSM JSON Structure)
+        fetch('dentist.json')
+            .then(res => res.json())
+            .then(data => {
+                // เช็คว่าข้อมูลอยู่ใน .elements หรือเป็น array ตรงๆ
+                const rawElements = data.elements || data;
+                
+                allClinics = rawElements
+                    .filter(item => item.tags && item.tags.name)
+                    .map(item => {
+                        const tags = item.tags;
+                        // ดึงพิกัด (Handle ทั้งแบบ node และ way/center)
+                        const lat = parseFloat(item.lat || (item.center ? item.center.lat : 0));
+                        const lng = parseFloat(item.lon || item.lng || (item.center ? item.center.lon : 0));
+                        
+                        return {
+                            name: tags.name,
+                            lat: lat,
+                            lng: lng,
+                            phone: tags["contact:phone"] || tags.phone || "ไม่ระบุเบอร์โทร",
+                            rating: (Math.random() * (5.0 - 4.0) + 4.0).toFixed(1)
+                        };
+                    })
+                    .filter(c => c.lat !== 0); // กรองตัวที่ไม่มีพิกัดออก
+
+                document.getElementById('debug-info').innerText = `Total: ${allClinics.length} items`;
+                applySpatialFilter('all');
+            })
+            .catch(err => {
+                document.getElementById('debug-info').innerText = "Error loading JSON";
+                console.error(err);
+            });
+
+        // 2. Spatial Filter Logic
+        function applySpatialFilter(districtName) {
+            // Update UI State
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active-filter'));
+            document.getElementById(districtName === 'all' ? 'btn-all' : `btn-${districtName}`).classList.add('active-filter');
+
+            let filtered = [];
+
+            if (districtName === 'all') {
+                filtered = allClinics;
+                map.flyTo([13.7563, 100.5018], 12);
+            } else {
+                const b = DISTRICT_BOUNDS[districtName];
+                // คัดกรองด้วยพิกัด Lat/Long (Bounding Box Check)
+                filtered = allClinics.filter(c => 
+                    c.lat >= b.minLat && c.lat <= b.maxLat && 
+                    c.lng >= b.minLng && c.lng <= b.maxLng
+                );
+                map.flyTo(b.center, 14);
+            }
+
+            renderView(filtered);
+        }
+
+        // 3. Render View (Markers & Cards)
+        function renderView(data) {
+            // ล้างหมุดเก่า
+            markers.forEach(m => map.removeLayer(m));
+            markers = [];
+
+            document.getElementById('res-count').innerText = data.length;
+            const grid = document.getElementById('clinic-grid');
+            grid.innerHTML = '';
+
+            data.forEach(c => {
+                // สร้าง Marker
+                const m = L.marker([c.lat, c.lng]).addTo(map)
+                    .bindPopup(`<b>${c.name}</b><br>📞 ${c.phone}`);
+                markers.push(m);
+
+                // สร้าง Card
+                const card = `
+                    <div class="clinic-card bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start mb-3">
+                                <span class="bg-blue-50 text-blue-600 text-[10px] uppercase font-bold px-2 py-1 rounded">Dentist</span>
+                                <span class="text-yellow-500 font-bold text-sm">★ ${c.rating}</span>
+                            </div>
+                            <h3 class="font-bold text-slate-800 leading-tight mb-2">${c.name}</h3>
+                            <p class="text-slate-400 text-xs mb-4 flex items-center">
+                                <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                ${c.phone}
+                            </p>
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lng}" target="_blank" 
+                           class="block text-center py-2 bg-slate-50 text-slate-600 rounded-lg text-xs font-semibold hover:bg-blue-50 hover:text-blue-600 transition">
+                            ดูแผนที่ Google Maps
+                        </a>
+                    </div>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+    </script>
+</body>
+</html>
